@@ -1,0 +1,3 @@
+ultralytics>=8.4.67
+opencv-python
+lap>=0.5.12

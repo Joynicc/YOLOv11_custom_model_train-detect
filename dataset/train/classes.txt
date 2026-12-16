@@ -1,0 +1,5 @@
+car
+shuttle
+person
+rider
+truck

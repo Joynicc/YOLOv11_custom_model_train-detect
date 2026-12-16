@@ -1,0 +1,7 @@
+# Paths are relative to this file.
+# Each image needs a YOLO-format .txt label with the same name next to it.
+train: dataset/train
+val: dataset/val
+
+nc: 5
+names: ["car", "shuttle", "person", "rider", "truck"]
